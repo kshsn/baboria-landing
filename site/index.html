@@ -3,7 +3,7 @@
   
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="BABORIA is a technology enabler: AI automation, telecom services, and software design and development, with FMCG supply chains and digital media (ROOTA) under one operating framework. Cairo, Egypt.">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
   <title>BABORIA | Technology Enabler &amp; Solutions | شركة أم وممكّن تكنولوجي</title>
   
   <!-- Typography -->
@@ -1566,11 +1566,29 @@
         display: none;
       }
     }
-    /* Wordmark lockup (BBR-GDL-001: mark before wordmark, Montserrat Light, 0.3em tracking) */
-    .brand-lockup { display: inline-flex; align-items: center; gap: 12px; direction: ltr; color: var(--text-main); line-height: 1; }
-    .brand-mark { height: 10px; width: auto; display: block; }
-    .brand-word { font-family: 'Montserrat', 'Reddit Sans', sans-serif; font-weight: 300; letter-spacing: 0.3em; font-size: 1.2rem; text-transform: uppercase; }
+    /* Supplied BABORIA logo; light-lettered copy for the dark theme */
+    .brand-lockup { display: inline-flex; direction: ltr; line-height: 0; }
+    .brand-img { width: auto; height: 56px; }
     .footer-lockup { margin-bottom: 20px; }
+    .footer-lockup .brand-img { height: 96px; }
+    .brand-img.on-dark { display: none; }
+    :root:has(#theme-toggle:checked) .brand-img.on-light { display: none; }
+    :root:has(#theme-toggle:checked) .brand-img.on-dark { display: block; }
+    @media (max-width: 576px) { .header-lockup .brand-img { height: 46px; } }
+    .header-inner { gap: 20px; }
+    .brand-logo-wrap { flex-shrink: 0; }
+    .nav-link { white-space: nowrap; }
+    @media (max-width: 440px) {
+      .header-inner { gap: 8px; padding: 0 12px; }
+      .header-lockup .brand-img { height: 38px; }
+      .header-actions, .header-controls { gap: 6px; }
+      .theme-btn [class*="theme-label"] { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    }
+    @media (max-width: 1280px) {
+      nav.nav-menu { gap: 14px; }
+      .nav-link { font-size: 0.75rem; letter-spacing: 0.03em; }
+      .header-actions, .header-controls { gap: 8px; }
+    }
 
     /* Fix: theme x language label matrix (source showed EN + AR labels together) */
     html body #theme-toggle ~ .page-wrapper .theme-btn .theme-label-dark,
@@ -1599,7 +1617,7 @@
     <header>
       <div class="container header-inner">
         <a href="#overview" class="brand-logo-wrap" aria-label="Baboria Home">
-          <span class="brand-lockup header-lockup" role="img" aria-label="Baboria"><svg class="brand-mark" viewBox="0 0 750 100" aria-hidden="true" focusable="false"><rect x="0" y="0" width="300" height="100" fill="#EC3013"/><rect x="350" y="0" width="100" height="100" fill="currentColor"/><rect x="500" y="0" width="100" height="100" fill="currentColor"/><rect x="650" y="0" width="100" height="100" fill="currentColor"/></svg><span class="brand-word">BABORIA</span></span>
+          <span class="brand-lockup header-lockup" role="img" aria-label="Baboria"><img class="brand-img on-light" src="logo.png" alt="" width="980" height="377"><img class="brand-img on-dark" src="logo-dark.png" alt="" width="980" height="377"></span>
           
           <!-- Header BABORIA Signature Motion Widget -->
           <div class="header-signature" title="BABORIA Parent System Active">
@@ -2689,7 +2707,7 @@
       <div class="container">
         <div class="footer-top">
           <div>
-            <span class="brand-lockup footer-lockup" role="img" aria-label="Baboria"><svg class="brand-mark" viewBox="0 0 750 100" aria-hidden="true" focusable="false"><rect x="0" y="0" width="300" height="100" fill="#EC3013"/><rect x="350" y="0" width="100" height="100" fill="currentColor"/><rect x="500" y="0" width="100" height="100" fill="currentColor"/><rect x="650" y="0" width="100" height="100" fill="currentColor"/></svg><span class="brand-word">BABORIA</span></span>
+            <span class="brand-lockup footer-lockup" role="img" aria-label="Baboria"><img class="brand-img on-light" src="logo.png" alt="" width="980" height="377"><img class="brand-img on-dark" src="logo-dark.png" alt="" width="980" height="377"></span>
             <p class="footer-about">
               <span class="lang-en">Technology that enables. Solutions that move business forward.</span>
               <span class="lang-ar">تكنولوجيا تمكّن. حلول تدفع الأعمال إلى الأمام.</span>
